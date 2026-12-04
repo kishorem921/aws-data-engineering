@@ -140,9 +140,9 @@
 
 
 
-* **open() - used to open the file to read or write.** 
+* **open() - used to open the file to read or write.**
 
-&#x09;	**eg:- with open("input.txt", "r") as f:** 
+&#x09;	**eg:- with open("input.txt", "r") as f:**
 
 &#x09;		**content = f.read()**
 
@@ -150,7 +150,7 @@
 
 &#x09;	**(or)**
 
-&#x09;    **Absolute or relative path vazhiya open pannalaam** 
+&#x09;    **Absolute or relative path vazhiya open pannalaam**
 
 
 
@@ -200,7 +200,7 @@
 
 
 
-* **Enumerate() - is used for iterate over an iterable while keeping track of both the index and the value.** 
+* **Enumerate() - is used for iterate over an iterable while keeping track of both the index and the value.**
 
 &#x09;
 
@@ -212,11 +212,73 @@
 
 
 
-&#x09;
+**File handling in python**
 
 &#x09;
 
+* CSV - Comma separated values file.
 
+
+
+* import csv - to import and handling csv file in python
+
+
+
+* reader = csv.reader(file) - to read csv data row by row.
+
+
+
+* next(reader) - to skip headers(column names). Because headers are meta data, not actual data.
+
+
+
+* row\[0], row\[1] - these are used for accessing columns
+
+
+
+* row = line.strip().split(",")  - to split the string separately
+
+
+
+* error handling - 
+
+
+
+&#x09;	to handle bad data and to prevent program crashes
 
 &#x09;
+
+&#x09;	try:
+
+&#x09;	   age = int("abc")
+
+&#x09;	except ValueError:
+
+&#x09;	   print("Invalid Number")
+
+
+
+* **Data Validation**
+
+
+
+&#x09;**\* To skip empty names**
+
+&#x09;**\* skip bad records**
+
+&#x09;**\* Improve Data quality**
+
+
+
+&#x09;	**eg:- if not row\[1].strip():**
+
+&#x20;   			**continue**
+
+
+
+
+
+
+
+
 
