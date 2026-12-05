@@ -1,4 +1,17 @@
-git status
-git add .
-git commit -m "Meaningful message"
-git push
+* git init - This command creates a new Git repository in your current directory. 
+
+	     It creates a hidden .git directory that contains all Git metadata.
+
+	 
+* git status - This lets you see the current status of your repository. 
+
+	       which files have been changed, which are staged, etc.
+
+
+* git add .
+
+
+* git commit -m "Meaningful message"
+
+
+* git push

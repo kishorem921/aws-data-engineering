@@ -1,0 +1,14 @@
+[
+    {
+        "id": 102,
+        "Name": "Rahul",
+        "Role": "Cloud Admin",
+        "city": "Chennai"
+    },
+    {
+        "id": 103,
+        "name": "Arun",
+        "role": "Data Engineer",
+        "city": "Chennai"
+    }
+]

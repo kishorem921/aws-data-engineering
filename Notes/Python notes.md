@@ -240,7 +240,7 @@
 
 
 
-* error handling - 
+* error handling -
 
 
 
@@ -262,17 +262,111 @@
 
 
 
-&#x09;**\* To skip empty names**
+&#x09;**\*** To skip empty names
 
-&#x09;**\* skip bad records**
+&#x09;\* skip bad records
 
-&#x09;**\* Improve Data quality**
+&#x09;\* Improve Data quality
 
 
 
-&#x09;	**eg:- if not row\[1].strip():**
+&#x09;	**eg:-** if not row\[1].strip():
 
-&#x20;   			**continue**
+&#x20;   			continue
+
+
+
+* **List**
+
+
+
+&#x09;\* List stores values in order. eg:- employee = \[101, "Kishore", "Data Engineer"]
+
+&#x09;\* Values are accessed using index position. eg:- employee\[0]
+
+
+
+
+
+* **Dictionary**
+
+&#x09;
+
+&#x09;**\*** Dictionary stores data as key : value pairs. eg:- employee = { "id": 101, "name": "Kishore", "role": "Data Engineer"}
+
+&#x09;\* Uses keys to access. eg:- employee\["id"]
+
+&#x09;\* Keys are like column names.
+
+&#x09;\* Values are the actual data
+
+&#x09;\* Used in APIs and JSONs
+
+
+
+&#x09;\*employee.items() - this function helps to convert the data to pairs and get the key and value together. eg:- ("id", 101). items() is mainly used for JSONs and APIs.
+
+
+
+&#x09;\* employee.keys() - .keys() used for getting keys only
+
+&#x09;\* employees.values() - .values() used for getting values only
+
+
+
+* **Nested Dictionary**
+
+&#x09;
+
+&#x09;**\* means a dictionary inside another dictionary.**
+
+&#x09;	**Example:**
+
+&#x09;		**employee = {"address":** 
+
+&#x09;		   **{**
+
+&#x20;       		   **"city": "Chennai"**
+
+&#x20;   			   **}**
+
+&#x09;	        **}**
+
+&#x20;
+
+&#x09;\* To access dictionary which is inside another dictionary - eg:- employee\["address"]\["city"]
+
+
+
+
+
+&#x09;**\* Real-world APIs and JSON responses commonly contain nested dictionaries.**
+
+
+
+
+
+
+
+* **JSON -** 
+
+&#x09;
+
+&#x09;**\* A JSON object is almost same as python dictionary.**
+
+&#x09;**\* Almost every modern DE pipeline starts with JSON. eg:- REST API, AWS Services, Kafka Messages, App Logs, NoSQL DBs**
+
+
+
+&#x09;**\* import json - built-in python module to import json files.**
+
+&#x09;**\* json.load(file) - converts JSON to python dictionary**
+
+&#x09;**\* data\["name"] - to access values in the file - (name is key, value will return by calling with key)**
+
+
+
+
 
 
 
