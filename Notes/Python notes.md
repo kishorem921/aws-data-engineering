@@ -360,9 +360,23 @@
 
 &#x09;**\* import json - built-in python module to import json files.**
 
-&#x09;**\* json.load(file) - converts JSON to python dictionary**
+&#x09;**\* json.load(file) - to read and converts JSON to python dictionary**
 
 &#x09;**\* data\["name"] - to access values in the file - (name is key, value will return by calling with key)**
+
+
+
+
+
+&#x09;**\* json.dump(dictionary, file) - to write in JSON file. Dictionary --> JSON**
+
+&#x09;	**eg:- json.dump(employee, file, indent=4)  - indent is to make the written data in JSON readable.**
+
+
+
+&#x09;**\* data\["name"] = data\["name"].upper()  - to transform the data in the JSON file.**
+
+
 
 
 
