@@ -8,6 +8,25 @@ IAM--
 	* IAM Policy - IAM policy is used for specifies what action is allowed or denied on which resources. Policies can be attached to groups, users, roles.
 
 
+
+IAM Policies--
+
+	* An IAM Policy is a JSON file that defines who can do what on which resources. (Yaaru entha service la enna pannanum nu rules ku per than IAM policy)
+	* eg:- {
+    		"Effect": "Allow",        # Giving permission (allow or deny)
+    		"Action": "s3:GetObject", # what can do (s3:GetObject - read file, s3:PutObject - upload/write file, s3:DeleteObject - delete file)
+    		"Resource": "*"		  # where and which specific resource
+	       }
+
+	* real time example - Glue Job (if a glue job needs access for S3 data)
+    				 ↓
+			      IAM Role
+     				 ↓
+			      Policy
+     				 ↓
+			     Access S3
+
+
 S3--
 
 	* S3 stands for simple storage service
