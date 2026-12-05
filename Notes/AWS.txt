@@ -34,3 +34,41 @@ Spark / Glue
 Redshift
   ↓
 Dashboard
+
+
+
+Types of S3 storage services - 
+	
+S3 Standard - eg:- (for Daily ETL Files, Active customer data)
+		
+		* for frequently accessed data. 
+
+		* Fast retrieval
+		
+		*Highest storage cost.
+
+S3 Standard Infrequent Access - eg:-(For Monthly reports, Historical Dashboards, Past year sales data)
+
+		* Lower storage cost
+	
+		* Quick retrieval
+
+		* Occasional access
+
+S3 Glacier - eg:- (For Backups, Compliance records, Audit logs)
+
+		* Archive storage
+
+		* Lowest storage cost
+
+		* Slow retrieval
+
+
+Lifecycle Example -  
+
+			New Data → Standard 
+		
+			90 Days → Standard-IA 
+
+			1 Year → Glacier
+
