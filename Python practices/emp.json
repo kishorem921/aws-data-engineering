@@ -1,0 +1,17 @@
+[
+    {
+        "id": 101,
+        "name": "Kishore",
+        "department": "Data"
+    },
+    {
+        "id": 102,
+        "name": "Rahul",
+        "department": "Analytics"
+    },
+    {
+        "id": 103,
+        "name": "Arun",
+        "department": "Cloud"
+    }
+]

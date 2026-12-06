@@ -91,3 +91,27 @@ Lifecycle Example -
 
 			1 Year → Glacier
 
+
+S3 Versioning--
+
+		* S3 Versioning keeps multiple versions of an object in a bucket, allowing recovery from accidental deletions or overwrites.
+
+		* Maintain multiple versions of the same file.
+
+		* Benefits:
+			- Recovery
+			- Backup
+			- Audit History
+			- Rollback Capability
+
+S3 Lifecycle policies --
+
+		* Policies to transition the objects(files) between storage classes or delete them automatically by defining the policies.
+
+		* Benefits:
+			- Cost Optimization
+			- Automated Data Management
+
+		* eg:- 2025 sales report iruku na athu first 6 months standard storage la irukum.
+		       After 6 months, Infrequent access ku pogum. 
+		       after 2 years, glacier ku pogum
