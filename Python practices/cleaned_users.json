@@ -1,0 +1,82 @@
+[
+    {
+        "name": "Leanne Graham",
+        "id": 1,
+        "user_name": "Bret",
+        "email": "Sincere@april.biz",
+        "city": "Gwenborough",
+        "company_name": "Romaguera-Crona"
+    },
+    {
+        "name": "Ervin Howell",
+        "id": 2,
+        "user_name": "Antonette",
+        "email": "Shanna@melissa.tv",
+        "city": "Wisokyburgh",
+        "company_name": "Deckow-Crist"
+    },
+    {
+        "name": "Clementine Bauch",
+        "id": 3,
+        "user_name": "Samantha",
+        "email": "Nathan@yesenia.net",
+        "city": "McKenziehaven",
+        "company_name": "Romaguera-Jacobson"
+    },
+    {
+        "name": "Patricia Lebsack",
+        "id": 4,
+        "user_name": "Karianne",
+        "email": "Julianne.OConner@kory.org",
+        "city": "South Elvis",
+        "company_name": "Robel-Corkery"
+    },
+    {
+        "name": "Chelsey Dietrich",
+        "id": 5,
+        "user_name": "Kamren",
+        "email": "Lucio_Hettinger@annie.ca",
+        "city": "Roscoeview",
+        "company_name": "Keebler LLC"
+    },
+    {
+        "name": "Mrs. Dennis Schulist",
+        "id": 6,
+        "user_name": "Leopoldo_Corkery",
+        "email": "Karley_Dach@jasper.info",
+        "city": "South Christy",
+        "company_name": "Considine-Lockman"
+    },
+    {
+        "name": "Kurtis Weissnat",
+        "id": 7,
+        "user_name": "Elwyn.Skiles",
+        "email": "Telly.Hoeger@billy.biz",
+        "city": "Howemouth",
+        "company_name": "Johns Group"
+    },
+    {
+        "name": "Nicholas Runolfsdottir V",
+        "id": 8,
+        "user_name": "Maxime_Nienow",
+        "email": "Sherwood@rosamond.me",
+        "city": "Aliyaview",
+        "company_name": "Abernathy Group"
+    },
+    {
+        "name": "Glenna Reichert",
+        "id": 9,
+        "user_name": "Delphine",
+        "email": "Chaim_McDermott@dana.io",
+        "city": "Bartholomebury",
+        "company_name": "Yost and Sons"
+    },
+    {
+        "name": "Clementina DuBuque",
+        "id": 10,
+        "user_name": "Moriah.Stanton",
+        "email": "Rey.Padberg@karina.biz",
+        "city": "Lebsackbury",
+        "company_name": "Hoeger LLC"
+    }
+]
