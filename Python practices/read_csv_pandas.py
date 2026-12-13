@@ -5,6 +5,11 @@ file_path = Path(__file__).parent / "employees1.csv"
 
 df = pd.read_csv(file_path)
 
+data_employees = df[df["department"] == "data"]
+print(data_employees)
+
+data_employees.to_csv("data_department.csv" , index=False) 
+
 
 print(df)
 
@@ -47,3 +52,4 @@ print(df["salary"].sum())   # to find sum value for salary column
 print(df["salary"].median())  #to find median
 
 print(df["salary"].max())  # to find max value
+
